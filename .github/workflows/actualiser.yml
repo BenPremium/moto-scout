@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - 'collect.py'
+      - 'ingest_partner.py'
       - '.github/workflows/actualiser.yml'
   schedule:
     - cron: '17 */6 * * *'
@@ -19,6 +20,10 @@ jobs:
         with:
           python-version: '3.12'
       - run: python collect.py
+      - name: Importer les flux partenaires autorisés
+        env:
+          MOTO_PARTNER_FEEDS: ${{ secrets.MOTO_PARTNER_FEEDS }}
+        run: python ingest_partner.py
       - name: Publier les données
         run: |
           git config user.name "github-actions[bot]"
