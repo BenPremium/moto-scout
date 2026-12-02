@@ -1,0 +1,462 @@
+{
+ "meta": {
+  "note": "Caractéristiques : valeurs constructeur arrondies, saisies sans accès direct aux fiches en ligne depuis la session de développement. Les champs null sont inconnus. Évaluations 1-5 = jugement éditorial MOTO SCOUT, pas une mesure. À confirmer sur la fiche constructeur et le certificat de conformité.",
+  "verified": false
+ },
+ "models": [
+  {
+   "id": "honda-cb500x",
+   "brand": "Honda",
+   "name": "CB500X",
+   "aliases": [
+    "cb500x",
+    "cb 500 x"
+   ],
+   "category": "Trail routier",
+   "cc": 471,
+   "kw": 35,
+   "weight": 199,
+   "seat": 830,
+   "fuel": null,
+   "maint": 380,
+   "rel": 5,
+   "comfort": 4,
+   "urban": 4,
+   "daily": 5,
+   "highway": 4,
+   "travel": 5,
+   "parts": 5,
+   "newbie": 5,
+   "pros": [
+    "Bicylindre réputé très fiable",
+    "Position confortable, bonne protection",
+    "Pièces et réseau Honda partout"
+   ],
+   "cons": [
+    "Poids plutôt élevé pour un A2",
+    "Selle haute (830 mm)",
+    "Bridage non nécessaire mais puissance modérée"
+   ],
+   "watch": [
+    "Entretien chaîne (graissage, tension)",
+    "Pneus et plaquettes selon usage",
+    "Carnet Honda tamponné"
+   ]
+  },
+  {
+   "id": "honda-nx500",
+   "brand": "Honda",
+   "name": "NX500",
+   "aliases": [
+    "nx500",
+    "nx 500"
+   ],
+   "category": "Trail routier",
+   "cc": 471,
+   "kw": 35,
+   "weight": 196,
+   "seat": 830,
+   "fuel": null,
+   "maint": 380,
+   "rel": 5,
+   "comfort": 4,
+   "urban": 4,
+   "daily": 5,
+   "highway": 4,
+   "travel": 5,
+   "parts": 5,
+   "newbie": 5,
+   "pros": [
+    "Évolution de la CB500X (2024)",
+    "Fiabilité du bicylindre Honda",
+    "Équipement moderne"
+   ],
+   "cons": [
+    "Occasion récente donc peu de recul",
+    "Prix d'occasion élevé"
+   ],
+   "watch": [
+    "Vérifier la garantie constructeur restante",
+    "Entretien chaîne"
+   ]
+  },
+  {
+   "id": "honda-cb500f",
+   "brand": "Honda",
+   "name": "CB500F",
+   "aliases": [
+    "cb500f",
+    "cb 500 f"
+   ],
+   "category": "Roadster",
+   "cc": 471,
+   "kw": 35,
+   "weight": 189,
+   "seat": 785,
+   "fuel": null,
+   "maint": 360,
+   "rel": 5,
+   "comfort": 3,
+   "urban": 5,
+   "daily": 5,
+   "highway": 3,
+   "travel": 3,
+   "parts": 5,
+   "newbie": 5,
+   "pros": [
+    "Très facile à vivre, selle basse",
+    "Fiabilité éprouvée",
+    "Coûts d'usage maîtrisés"
+   ],
+   "cons": [
+    "Aucune protection au vent",
+    "Moins adaptée aux longs trajets autoroutiers"
+   ],
+   "watch": [
+    "Chaîne et pignons",
+    "Traces de chute (leviers, cale-pieds, sabot)"
+   ]
+  },
+  {
+   "id": "honda-forza-350",
+   "brand": "Honda",
+   "name": "Forza 350",
+   "aliases": [
+    "forza 350",
+    "forza350",
+    "nss350",
+    "forza"
+   ],
+   "category": "Maxi-scooter",
+   "cc": 330,
+   "kw": 21.7,
+   "weight": 184,
+   "seat": 780,
+   "fuel": null,
+   "maint": 320,
+   "rel": 4,
+   "comfort": 5,
+   "urban": 5,
+   "daily": 5,
+   "highway": 4,
+   "travel": 4,
+   "parts": 5,
+   "newbie": 5,
+   "pros": [
+    "Confort et rangement sous la selle",
+    "Idéal trajets quotidiens",
+    "Pièces et réseau Honda"
+   ],
+   "cons": [
+    "Poids élevé à l'arrêt",
+    "Performances limitées sur autoroute"
+   ],
+   "watch": [
+    "Variateur : courroie et galets selon le carnet",
+    "Pneus et freins",
+    "Fonctionnement du Smart Key"
+   ]
+  },
+  {
+   "id": "yamaha-xmax-300",
+   "brand": "Yamaha",
+   "name": "XMAX 300",
+   "aliases": [
+    "xmax 300",
+    "xmax300",
+    "x-max 300",
+    "xmax"
+   ],
+   "category": "Maxi-scooter",
+   "cc": 292,
+   "kw": 20.6,
+   "weight": 179,
+   "seat": 795,
+   "fuel": null,
+   "maint": 320,
+   "rel": 4,
+   "comfort": 5,
+   "urban": 5,
+   "daily": 5,
+   "highway": 4,
+   "travel": 4,
+   "parts": 5,
+   "newbie": 5,
+   "pros": [
+    "Référence du maxi-scooter",
+    "Bonne tenue de route",
+    "Très répandu donc pièces faciles"
+   ],
+   "cons": [
+    "Prix d'occasion souvent élevé",
+    "Cible fréquente des vols"
+   ],
+   "watch": [
+    "Antivol et état du contacteur",
+    "Variateur et galets",
+    "Historique d'entretien"
+   ]
+  },
+  {
+   "id": "kawasaki-z400",
+   "brand": "Kawasaki",
+   "name": "Z400",
+   "aliases": [
+    "z400",
+    "z 400"
+   ],
+   "category": "Roadster",
+   "cc": 399,
+   "kw": 33.4,
+   "weight": 168,
+   "seat": 785,
+   "fuel": null,
+   "maint": 340,
+   "rel": 4,
+   "comfort": 3,
+   "urban": 4,
+   "daily": 4,
+   "highway": 3,
+   "travel": 2,
+   "parts": 4,
+   "newbie": 4,
+   "pros": [
+    "Léger et vif",
+    "Look sportif",
+    "Moteur agréable à l'accélération"
+   ],
+   "cons": [
+    "Aucune protection au vent",
+    "Autonomie et confort limités en voyage"
+   ],
+   "watch": [
+    "Chaîne",
+    "Traces de chute",
+    "Usage sportif éventuel du précédent propriétaire"
+   ]
+  },
+  {
+   "id": "kawasaki-z500",
+   "brand": "Kawasaki",
+   "name": "Z500",
+   "aliases": [
+    "z500",
+    "z 500"
+   ],
+   "category": "Roadster",
+   "cc": 451,
+   "kw": 35,
+   "weight": 171,
+   "seat": 785,
+   "fuel": null,
+   "maint": 340,
+   "rel": 4,
+   "comfort": 3,
+   "urban": 4,
+   "daily": 4,
+   "highway": 3,
+   "travel": 2,
+   "parts": 4,
+   "newbie": 4,
+   "pros": [
+    "Léger, plus de couple que la Z400",
+    "Version récente"
+   ],
+   "cons": [
+    "Peu de recul sur la fiabilité à long terme",
+    "Prix d'occasion encore élevé"
+   ],
+   "watch": [
+    "Vérifier la garantie restante",
+    "Chaîne"
+   ]
+  },
+  {
+   "id": "bmw-g310gs",
+   "brand": "BMW",
+   "name": "G 310 GS",
+   "aliases": [
+    "g310gs",
+    "g 310 gs",
+    "310 gs"
+   ],
+   "category": "Trail",
+   "cc": 313,
+   "kw": 25,
+   "weight": 175,
+   "seat": 835,
+   "fuel": null,
+   "maint": 420,
+   "rel": 3,
+   "comfort": 3,
+   "urban": 4,
+   "daily": 4,
+   "highway": 2,
+   "travel": 3,
+   "parts": 4,
+   "newbie": 4,
+   "pros": [
+    "Légère et maniable",
+    "Image trail BMW",
+    "Prix d'occasion souvent plus accessible"
+   ],
+   "cons": [
+    "Monocylindre : vibrations et autoroute limitée",
+    "Puissance modeste (25 kW)",
+    "Selle haute (835 mm)"
+   ],
+   "watch": [
+    "Historique d'entretien en réseau BMW",
+    "État de la chaîne",
+    "Rappels constructeur à vérifier"
+   ]
+  },
+  {
+   "id": "voge-500ds",
+   "brand": "Voge",
+   "name": "500 DS",
+   "aliases": [
+    "500ds",
+    "500 ds",
+    "voge 500"
+   ],
+   "category": "Trail routier",
+   "cc": null,
+   "kw": null,
+   "weight": null,
+   "seat": null,
+   "fuel": null,
+   "maint": null,
+   "rel": 3,
+   "comfort": 3,
+   "urban": 3,
+   "daily": 3,
+   "highway": 3,
+   "travel": 3,
+   "parts": 3,
+   "newbie": 3,
+   "pros": [
+    "Rapport équipement/prix attractif en neuf"
+   ],
+   "cons": [
+    "Réseau et valeur de revente moins établis",
+    "Caractéristiques à confirmer sur fiche"
+   ],
+   "watch": [
+    "Disponibilité des pièces localement",
+    "Entretien en concession agréée"
+   ]
+  },
+  {
+   "id": "voge-525dsx",
+   "brand": "Voge",
+   "name": "525 DSX",
+   "aliases": [
+    "525dsx",
+    "525 dsx",
+    "dsx"
+   ],
+   "category": "Trail routier",
+   "cc": null,
+   "kw": null,
+   "weight": null,
+   "seat": null,
+   "fuel": null,
+   "maint": null,
+   "rel": 3,
+   "comfort": 3,
+   "urban": 3,
+   "daily": 3,
+   "highway": 3,
+   "travel": 3,
+   "parts": 3,
+   "newbie": 3,
+   "pros": [
+    "Équipement généreux"
+   ],
+   "cons": [
+    "Réseau et valeur de revente moins établis",
+    "Caractéristiques à confirmer sur fiche"
+   ],
+   "watch": [
+    "Version A2 / puissance sur la carte grise",
+    "Disponibilité des pièces"
+   ]
+  },
+  {
+   "id": "zontes-350",
+   "brand": "Zontes",
+   "name": "350",
+   "aliases": [
+    "zontes 350",
+    "350d",
+    "350e",
+    "350t",
+    "zt350"
+   ],
+   "category": "Roadster / Trail",
+   "cc": null,
+   "kw": null,
+   "weight": null,
+   "seat": null,
+   "fuel": null,
+   "maint": null,
+   "rel": 3,
+   "comfort": 3,
+   "urban": 3,
+   "daily": 3,
+   "highway": 3,
+   "travel": 3,
+   "parts": 3,
+   "newbie": 3,
+   "pros": [
+    "Finitions soignées pour le prix"
+   ],
+   "cons": [
+    "Réseau limité",
+    "Plusieurs variantes 350 : identifier la version exacte"
+   ],
+   "watch": [
+    "Version exacte (D, E, T…)",
+    "Garantie et suivi concession"
+   ]
+  },
+  {
+   "id": "zontes-368",
+   "brand": "Zontes",
+   "name": "368",
+   "aliases": [
+    "zontes 368",
+    "368e",
+    "368g",
+    "368d"
+   ],
+   "category": "Trail / Roadster",
+   "cc": null,
+   "kw": null,
+   "weight": null,
+   "seat": null,
+   "fuel": null,
+   "maint": null,
+   "rel": 3,
+   "comfort": 3,
+   "urban": 3,
+   "daily": 3,
+   "highway": 3,
+   "travel": 3,
+   "parts": 3,
+   "newbie": 3,
+   "pros": [
+    "Équipement moderne"
+   ],
+   "cons": [
+    "Réseau limité",
+    "Plusieurs variantes 368 : identifier la version exacte"
+   ],
+   "watch": [
+    "Version exacte et statut A2",
+    "Garantie et suivi concession"
+   ]
+  }
+ ]
+}
