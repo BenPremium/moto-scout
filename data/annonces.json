@@ -1,6 +1,7 @@
 {
-  "updated_at": null,
-  "status": "waiting_first_run",
-  "method": "Public RSS search results; unverified links",
+  "updated_at": "2026-12-02T21:46:45.912735+00:00",
+  "status": "ok",
+  "method": "Bing RSS public index (not direct marketplace data)",
+  "errors": [],
   "items": []
 }
